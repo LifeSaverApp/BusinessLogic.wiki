@@ -46,7 +46,7 @@ e.g:
 
 ### 2. GET /introsde/storage/getGoals
 
-This request return the list of the goals and their value in JSON.
+This request returns the list of the goals and their value in JSON.
 
 [Try](https://businesslogic.herokuapp.com/introsde/businessLogic/getGoals) 
 
@@ -74,11 +74,11 @@ e.g:
 
 ### 3. GET /introsde/storage/updateHP/1
 
-This request compare the goal value which is set with the user current health profile value and uses JSON.
+This request compares the goal value which is set with the user current health profile value and uses JSON.
 
 [Try](https://businesslogic.herokuapp.com/introsde/businessLogic/compare/steps)
 
-Body request e.g: 
+Body response e.g: 
 
 ```
  {
