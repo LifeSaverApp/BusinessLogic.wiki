@@ -75,6 +75,7 @@ e.g:
 ### 3. GET /introsde/storage/updateHP/1
 
 This request compare the goal value which is set with the user current health profile value and uses JSON.
+
 [Try](https://businesslogic.herokuapp.com/introsde/businessLogic/compare/steps)
 
 Body request e.g: 
